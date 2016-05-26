@@ -4,7 +4,7 @@ If you agree to be interviewed, we'll pick a time for the interview, which will 
 
 (The opportunity for you to edit your words is purposefully built into this process.  Money can be a fraught topic and interviewees have the right to determine what of their experiences and opinions end up being shared.  That said, I encourage you to minimize the amount of editing you do, so that the interview transcript remains understandable.)
 
-Questions will of course vary from person to person, but some common ones are:
+Questions will vary from person to person, but starting points may include:
 
 - How did you decide on the financial/resource model for your project?  How has that financial model influenced your decisions about developing/growing the project?
 - Have you ever been paid to work on a FOSS project?  How did the experience differ from volunteering?
